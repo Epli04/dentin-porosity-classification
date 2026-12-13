@@ -1,0 +1,164 @@
+[
+  {
+    "test": "roi06",
+    "validation": "roi05",
+    "train": [
+      "roi01",
+      "roi02",
+      "roi03",
+      "roi04"
+    ],
+    "counts": {
+      "train": [
+        3486,
+        21911,
+        34728
+      ],
+      "validation": [
+        434,
+        6606,
+        6353
+      ],
+      "test": [
+        1281,
+        3493,
+        12172
+      ]
+    }
+  },
+  {
+    "test": "roi01",
+    "validation": "roi06",
+    "train": [
+      "roi02",
+      "roi03",
+      "roi04",
+      "roi05"
+    ],
+    "counts": {
+      "train": [
+        3442,
+        21703,
+        35663
+      ],
+      "validation": [
+        1281,
+        3493,
+        12172
+      ],
+      "test": [
+        478,
+        6814,
+        5418
+      ]
+    }
+  },
+  {
+    "test": "roi02",
+    "validation": "roi01",
+    "train": [
+      "roi03",
+      "roi04",
+      "roi05",
+      "roi06"
+    ],
+    "counts": {
+      "train": [
+        3147,
+        21680,
+        35828
+      ],
+      "validation": [
+        478,
+        6814,
+        5418
+      ],
+      "test": [
+        1576,
+        3516,
+        12007
+      ]
+    }
+  },
+  {
+    "test": "roi03",
+    "validation": "roi02",
+    "train": [
+      "roi01",
+      "roi04",
+      "roi05",
+      "roi06"
+    ],
+    "counts": {
+      "train": [
+        2752,
+        24111,
+        29372
+      ],
+      "validation": [
+        1576,
+        3516,
+        12007
+      ],
+      "test": [
+        873,
+        4383,
+        11874
+      ]
+    }
+  },
+  {
+    "test": "roi04",
+    "validation": "roi03",
+    "train": [
+      "roi01",
+      "roi02",
+      "roi05",
+      "roi06"
+    ],
+    "counts": {
+      "train": [
+        3769,
+        20429,
+        35950
+      ],
+      "validation": [
+        873,
+        4383,
+        11874
+      ],
+      "test": [
+        559,
+        7198,
+        5429
+      ]
+    }
+  },
+  {
+    "test": "roi05",
+    "validation": "roi04",
+    "train": [
+      "roi01",
+      "roi02",
+      "roi03",
+      "roi06"
+    ],
+    "counts": {
+      "train": [
+        4208,
+        18206,
+        41471
+      ],
+      "validation": [
+        559,
+        7198,
+        5429
+      ],
+      "test": [
+        434,
+        6606,
+        6353
+      ]
+    }
+  }
+]

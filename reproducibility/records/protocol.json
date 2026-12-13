@@ -1,0 +1,96 @@
+{
+  "archive": {
+    "path": "/content/drive/MyDrive/MultiRes_ConfocFluo_HumanDentin.zip",
+    "size": 2894116631,
+    "modified_ns": 1778864367000000000
+  },
+  "classes": [
+    "tubules",
+    "branches",
+    "both"
+  ],
+  "splits": [
+    {
+      "test": "roi06",
+      "validation": "roi05",
+      "train": [
+        "roi01",
+        "roi02",
+        "roi03",
+        "roi04"
+      ]
+    },
+    {
+      "test": "roi01",
+      "validation": "roi06",
+      "train": [
+        "roi02",
+        "roi03",
+        "roi04",
+        "roi05"
+      ]
+    },
+    {
+      "test": "roi02",
+      "validation": "roi01",
+      "train": [
+        "roi03",
+        "roi04",
+        "roi05",
+        "roi06"
+      ]
+    },
+    {
+      "test": "roi03",
+      "validation": "roi02",
+      "train": [
+        "roi01",
+        "roi04",
+        "roi05",
+        "roi06"
+      ]
+    },
+    {
+      "test": "roi04",
+      "validation": "roi03",
+      "train": [
+        "roi01",
+        "roi02",
+        "roi05",
+        "roi06"
+      ]
+    },
+    {
+      "test": "roi05",
+      "validation": "roi04",
+      "train": [
+        "roi01",
+        "roi02",
+        "roi03",
+        "roi06"
+      ]
+    }
+  ],
+  "levels": [
+    "HR",
+    "x2"
+  ],
+  "batch_sizes": {
+    "resnet50": 32,
+    "efficientnet_b0": 64
+  },
+  "seed": 42,
+  "warmup_epochs": 3,
+  "finetune_epochs": 20,
+  "train_precision": "FP16 AMP with loss scaling",
+  "evaluation_precision": "FP32",
+  "augmentation": "hflip .5, vflip .5, rotation 30, ColorJitter(brightness .2, contrast .2)",
+  "class_weighting": "normalized inverse frequency from training ROIs only",
+  "selections": {
+    "acc": "highest validation ROI accuracy; earliest tie",
+    "f1": "highest validation ROI macro-F1 (3 classes); earliest tie"
+  },
+  "primary_selection": "f1",
+  "duration_checkpoint_every": 3,
+  "primary_metric": "fixed three-class macro-F1"
+}

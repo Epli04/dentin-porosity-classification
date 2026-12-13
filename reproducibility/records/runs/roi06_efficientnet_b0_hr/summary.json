@@ -1,0 +1,127 @@
+{
+  "run": "roi06_efficientnet_b0_hr",
+  "model": "efficientnet_b0",
+  "resolution": "HR",
+  "test": "roi06",
+  "validation": "roi05",
+  "train": [
+    "roi01",
+    "roi02",
+    "roi03",
+    "roi04"
+  ],
+  "seed": 42,
+  "train_counts": [
+    3486,
+    21911,
+    34728
+  ],
+  "validation_counts": [
+    434,
+    6606,
+    6353
+  ],
+  "class_weights": [
+    2.3819386959075928,
+    0.37896209955215454,
+    0.23909923434257507
+  ],
+  "primary_selection": "f1",
+  "checkpoint_selection": {
+    "acc": "highest validation ROI accuracy; earliest tie",
+    "f1": "highest validation ROI macro-F1 (3 classes); earliest tie"
+  },
+  "by_selection": {
+    "f1": {
+      "best_epoch": 19,
+      "best_validation_score": 0.6615182232378952,
+      "checkpoint_sha256": "27906396a74381b1000d48b366b9495de06571d18200a06e9d9b37d37f243788",
+      "predictions_sha256": "e002910ba470bb1649131af5b6da90c89c800f6236cebaf40eaee198d3b63641",
+      "n_test": 16946,
+      "test_counts": [
+        1281,
+        3493,
+        12172
+      ],
+      "accuracy_pct": 74.4423462764074,
+      "balanced_accuracy": 0.7338919032604508,
+      "macro_f1": 0.6508313856157261,
+      "macro_f1_present_classes": 0.6508313856157261,
+      "class_f1": [
+        0.42887294216969185,
+        0.7016661427224143,
+        0.821955071955072
+      ],
+      "class_sensitivity": [
+        0.7931303669008587,
+        0.6389922702547953,
+        0.7695530726256983
+      ],
+      "confusion_matrix": [
+        [
+          1016,
+          36,
+          229
+        ],
+        [
+          237,
+          2232,
+          1024
+        ],
+        [
+          2204,
+          601,
+          9367
+        ]
+      ],
+      "macro_auc": 0.8901363186919672
+    },
+    "acc": {
+      "best_epoch": 19,
+      "best_validation_score": 76.55491674755469,
+      "checkpoint_sha256": "f45eb29200e8babbff949707c2d454edc7389ac0232a150edc6bed9ac37bf892",
+      "predictions_sha256": "e002910ba470bb1649131af5b6da90c89c800f6236cebaf40eaee198d3b63641",
+      "n_test": 16946,
+      "test_counts": [
+        1281,
+        3493,
+        12172
+      ],
+      "accuracy_pct": 74.4423462764074,
+      "balanced_accuracy": 0.7338919032604508,
+      "macro_f1": 0.6508313856157261,
+      "macro_f1_present_classes": 0.6508313856157261,
+      "class_f1": [
+        0.42887294216969185,
+        0.7016661427224143,
+        0.821955071955072
+      ],
+      "class_sensitivity": [
+        0.7931303669008587,
+        0.6389922702547953,
+        0.7695530726256983
+      ],
+      "confusion_matrix": [
+        [
+          1016,
+          36,
+          229
+        ],
+        [
+          237,
+          2232,
+          1024
+        ],
+        [
+          2204,
+          601,
+          9367
+        ]
+      ],
+      "macro_auc": 0.8901363186919672
+    }
+  },
+  "gpu": "NVIDIA L4",
+  "amp": true,
+  "torch_version": "2.14.1+cu130"
+}
